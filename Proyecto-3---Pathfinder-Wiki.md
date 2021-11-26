@@ -7,7 +7,7 @@ Una de las principales aplicaciones de las estructuras de datos generales, es en
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
-b) 
+b) ![Diagrama de clases](https://github.com/dylangf16/Proyecto-03-Path-Finder/blob/main/Diagrama%20de%20Clases.png)
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
